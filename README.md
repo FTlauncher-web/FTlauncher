@@ -1,1 +1,1 @@
-# FTlauncher
+GO TO RELEASES FOR DOWNLOAD
